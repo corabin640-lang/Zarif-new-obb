@@ -1,3 +1,4 @@
-# Zarif-new-obb
+# FULLY FIXED  
 
-Initial repository setup for Zip2Git.
+t.me/RishantAPIs
+
